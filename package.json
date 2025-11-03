@@ -1,0 +1,19 @@
+{
+  "name": "mcp-file-search",
+  "version": "1.0.0",
+  "description": "MCP server for searching keywords in files",
+  "type": "module",
+  "bin": {
+    "mcp-file-search": "./index.mjs"
+  },
+  "scripts": {
+    "start": "node index.mjs",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["mcp", "file-search", "search"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.1.0"
+  }
+}
